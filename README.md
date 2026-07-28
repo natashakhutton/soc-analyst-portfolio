@@ -4,13 +4,13 @@ Hands-on SOC investigation write-ups and learning journals from my cybersecurity
 
 I use this repo to document my investigation process — not just the conclusion, but the reasoning at each step: why I ruled things in or out, what evidence I trusted, and how I'd defend the call.
 
-📌 **Connect with me:** [LinkedIn](#) | 📧 natashakhutton@gmail.com
+**Connect with me:** [LinkedIn](#) | natashakhutton@gmail.com
 
 ---
 
 ## Featured Investigation
 
-### 🔴 [CVE-2025-53770 — SharePoint ToolShell Auth Bypass & RCE](./writeups/sharepoint-toolshell-cve-2025-53770.md)
+### [CVE-2025-53770 — SharePoint ToolShell Auth Bypass & RCE](./writeups/sharepoint-toolshell-cve-2025-53770.md)
 Critical severity | Confirmed RCE via endpoint process-tree analysis | MITRE ATT&CK mapped
 
 A walkthrough of investigating a real, high-impact zero-day: from a single suspicious HTTP request to confirming full remote code execution by correlating network alerts with endpoint forensics.
