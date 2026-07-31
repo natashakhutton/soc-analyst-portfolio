@@ -2,7 +2,7 @@
 
 Hands-on SOC investigation write-ups and learning journals from my cybersecurity training. I'm currently a cybersecurity trainee at Zaio Institute of Technology, building on 7+ years of experience in business operations, systems administration, and client-facing support (Salesforce Certified Admin).
 
-I use this repo to document my investigation process — not just the conclusion, but the reasoning at each step: why I ruled things in or out, what evidence I trusted, and how I'd defend the call.
+I use this repo to document my investigation process, not just the conclusion, but the reasoning at each step: why I ruled things in or out, what evidence I trusted, and how I'd defend the call.
 
 **Connect with me:** www.linkedin.com/in/natasha-k-hutton | natashakhutton@gmail.com
 
