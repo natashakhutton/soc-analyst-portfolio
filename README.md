@@ -4,7 +4,7 @@ Hands-on SOC investigation write-ups and learning journals from my cybersecurity
 
 I use this repo to document my investigation process — not just the conclusion, but the reasoning at each step: why I ruled things in or out, what evidence I trusted, and how I'd defend the call.
 
-**Connect with me:** [LinkedIn](#) | natashakhutton@gmail.com
+**Connect with me:** www.linkedin.com/in/natasha-k-hutton | natashakhutton@gmail.com
 
 ---
 
